@@ -16,15 +16,18 @@ Ist die Seite nicht erreichbar, unter Settings, Pages die Quelle auf Branch `mai
 Die Unterkunftsseite erwartet je ein Foto, ebenfalls im Wurzelverzeichnis:
 
 - `luna-nai-yang.jpg`
+- `bk-seaside-thai-mueang.jpg`
+- `lodge-phang-nga.jpg`
+- `baan-tubkaek-krabi.jpg`
+- `laleuca-koh-yao-yai.jpg`
 - `sands-khao-lak.jpg`
 - `longtail-koh-phangan.jpg`
 - `sandy-bay-koh-phangan.jpg`
-- `bamboo-kingdom-ao-luek.jpg`
-- `blu-monkey-khao-thong.jpg`
 - `strand-samui.jpg`
 - `sempiak-lombok.jpg`
 - `mowies-gili-air.jpg`
 - `sanghyang-lembongan.jpg`
+- `pondok-baruna-lembongan.jpg`
 
 Fehlt eine Datei, zeigt die Seite automatisch `placeholder.svg`. Am besten eigene Fotos oder solche aus den Buchungsbestätigungen verwenden, Querformat, etwa 1200 mal 800 Pixel. Bilder von Hotelseiten direkt zu verlinken ist keine gute Idee, die Links brechen und die Rechte liegen beim Hotel.
 
